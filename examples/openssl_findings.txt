@@ -1,0 +1,9 @@
+OpenSSL 3.0.20 10 Feb 2026
+QID: OpenSSL vulnerable versions before 3.0.21
+
+Affected versions:
+from 3.0.0 before 3.0.21
+from 3.4.0 before 3.4.6
+from 3.5.0 before 3.5.7
+from 3.6.0 before 3.6.3
+from 4.0.0 before 4.0.1
